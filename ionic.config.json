@@ -1,0 +1,7 @@
+{
+  "name": "afazeres-tmp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
